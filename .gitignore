@@ -1,0 +1,6 @@
+__pycache__/
+*.db
+rapport.html
+*.log
+!exemple.log
+.env
