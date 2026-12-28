@@ -76,7 +76,7 @@ def detecter(lignes, config=None):
         file.append((e.date, e.utilisateur))
         rapides = sum(1 for d, _ in file if e.date - d <= courte)
         if rapides >= config.seuil:
-            signaler("force brute", e, f"{rapides} échecs en {config.fenetre} s")
+            signaler("force_brute", e, f"{rapides} échecs en {config.fenetre} s")
         vises = {u for d, u in file if e.date - d <= longue}
         if len(vises) >= config.comptes:
             signaler("spraying", e,
