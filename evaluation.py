@@ -9,7 +9,7 @@ def ligne(t, ip, user, ok=False):
                f"{user} from {ip} port 4000 ssh2")
 
 def generer_journal(graine=42):
-    rng = random.random(graine)
+    rng = random.Random(graine)
     debut = datetime(2026, 12, 21, 8)
     evenements, attaquants = [], set()
     for i in range(100): #utilisateurs normaux, avec fautes de frappe
